@@ -16,4 +16,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: dance-mod
-          path: dance-mod/build/libs/dance-mod-1.0.0.jar
+          path: dance-mod/build/libs/dance-mod-1.0.1.jar
